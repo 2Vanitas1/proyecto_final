@@ -19,7 +19,6 @@ public class FrmMenu {
         ventana.setSize(350, 250);
         ventana.setLocationRelativeTo(null);
 
-        // El cajero solo usa Ventas y Clientes
         btnCategorias.setVisible(usuario.esAdmin());
         btnTours.setVisible(usuario.esAdmin());
 
@@ -30,7 +29,6 @@ public class FrmMenu {
         ventana.setVisible(true);
     }
 
-    // Diseño de la ventana
     private void armarVentana() {
         panelPrincipal.setLayout(new BorderLayout(10, 10));
         panelPrincipal.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));

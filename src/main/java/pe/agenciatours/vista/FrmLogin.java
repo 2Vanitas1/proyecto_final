@@ -48,7 +48,6 @@ public class FrmLogin {
     }
 
 
-    // Diseño de la ventana
     private void armarVentana() {
         panelPrincipal.setLayout(new BorderLayout(10, 10));
         panelPrincipal.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));

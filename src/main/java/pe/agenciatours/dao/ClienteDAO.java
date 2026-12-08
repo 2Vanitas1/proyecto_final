@@ -28,7 +28,6 @@ public class ClienteDAO {
                 nombre, documento, id);
     }
 
-    // Se desactiva para no romper las ventas que ya tiene el cliente
     public void eliminar(int id) throws SQLException {
         ejecutar("UPDATE clientes SET activo = FALSE WHERE id = ? AND nombre <> 'Público en general'", id);
     }
